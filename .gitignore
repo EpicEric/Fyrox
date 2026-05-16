@@ -1,7 +1,6 @@
 /target
 **/*.rs.bk
 /cloc
-*.lock
 *.log
 /*.png
 /examples/data/lightmaps
